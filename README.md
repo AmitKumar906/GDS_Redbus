@@ -1,6 +1,6 @@
 # Operator Onboarding | redBus
 
-Landing page for bus operators and travel agents, based on the [Figma design](https://www.figma.com/design/jqMdNvNvxwEOvsXNj9Dps8/Operator-Onboarding?node-id=1279-1666).
+Landing page for bus operators and travel agents, based on the [Figma design](https://www.figma.com/design/).
 
 ## Stack
 
